@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Website</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/product-card.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+
+
+<header>
+        <div class="apple">
+            
+            <div id="banana">
+                <h1><b>R O Z A</b></h1>
+            </div>
+            
+            <div>
+                <nav id="menu">
+                    <a href="#"><b>Home</b></a>
+                    <a href="#">Fashion</a>
+                    <a href="#">Electronics</a>
+                    <a href="#">Books</a>
+                    <a href="#">About Us</a>
+                </nav>
+            </div>
+            
+            <div>
+                <a href="">Login</a>
+                <a href="" id="oo">Sign Up</a>
+            </div>
+            
+        </div>
+    </header>
+
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+    
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <section class="hero bg-gradient-to-r from-purple-500 to-indigo-600 rounded-2xl p-8 mb-12 text-white">
+            <div class="max-w-2xl">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Explore the Cosmos of Shopping</h1>
+                <p class="text-xl mb-6">Discover stellar deals from across the universe</p>
+                <a href="#products" class="bg-white text-purple-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300 inline-block">Shop Now</a>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section id="products" class="mb-16">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-3xl font-bold">Featured Products</h2>
+                <a href="#" class="text-indigo-600 hover:text-indigo-800 font-medium flex items-center">
+                    View all <i data-feather="chevron-right" class="ml-1"></i>
+                </a>
+            </div>
+
+            <section class="mb-12 bg-white rounded-xl shadow-md p-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-6 md:mb-0 md:pr-8">
+                    <h2 class="text-3xl font-semibold text-gray-800 mb-4">Summer Sale!</h2>
+                    <p class="text-gray-600 mb-6">Up to 50% off on selected items. Limited time offer. Don't miss out!</p>
+                    <button class="bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-6 rounded-lg transition duration-300">
+                        Shop Now
+                    </button>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="http://static.photos/retail/1200x630/1" alt="Summer Sale" class="rounded-lg w-full">
+                </div>
+            </div>
+        </section>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <product-card 
+                    image="http://static.photos/technology/640x360/1"
+                    title="Quantum Laptop"
+                    price="1299.99"
+                    rating="4.8"
+                    category="Electronics">
+                </product-card>
+                
+                <product-card 
+                    image="http://static.photos/fashion/640x360/2"
+                    title="Nebula Jacket"
+                    price="89.99"
+                    rating="4.5"
+                    category="Fashion">
+                </product-card>
+                
+                <product-card 
+                    image="http://static.photos/home/640x360/3"
+                    title="Galactic Smart Home"
+                    price="349.99"
+                    rating="4.9"
+                    category="Home">
+                </product-card>
+                
+                <product-card 
+                    image="http://static.photos/health/640x360/4"
+                    title="Cosmic Fitness Band"
+                    price="79.99"
+                    rating="4.3"
+                    category="Health">
+                </product-card>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8">Shop by Category</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                  <a href="#" class="category-card bg-gradient-to-br from-green-500 to-green-700">
+                    <i data-feather="home"></i>
+                    <span>Home</span>
+                <a href="#" class="category-card bg-gradient-to-br from-pink-500 to-pink-700">
+                    <i data-feather="shopping-bag"></i>
+                    <span>Fashion</span>
+                </a>
+                <a href="#" class="category-card bg-gradient-to-br from-blue-500 to-blue-700">
+                    <i data-feather="smartphone"></i>
+                    <span>Electronics</span>
+                </a>
+                <a href="#" class="category-card bg-gradient-to-br from-yellow-500 to-yellow-700">
+                   <i data-feather="book" class="w-8 h-8 mx-auto text-white-600 mb-3"></i>
+                    <h3 class="font-medium text-white-800">Books</h3>
+                </a>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="bg-gray-100 rounded-2xl p-8 mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">What Our Customers Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="testimonial bg-white p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center mr-4">
+                            <i data-feather="user" class="text-purple-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Sarah K.</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="fill-current"></i>
+                                <i data-feather="star" class="fill-current"></i>
+                                <i data-feather="star" class="fill-current"></i>
+                                <i data-feather="star" class="fill-current"></i>
+                                <i data-feather="star" class="fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"The Quantum Laptop is out of this world! Blazing fast performance and stellar design."</p>
+                </div>
+                <div class="testimonial bg-white p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                            <i data-feather="user" class="text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Mike T.</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="fill-current"></i>
+                                <i data-feather="star" class="fill-current"></i>
+                                <i data-feather="star" class="fill-current"></i>
+                                <i data-feather="star" class="fill-current"></i>
+                                <i data-feather="star" class="fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"ShopSphere delivers cosmic service. My Nebula Jacket arrived in warp speed!"</p>
+                </div>
+                <div class="testimonial bg-white p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center mr-4">
+                            <i data-feather="user" class="text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Lisa M.</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="fill-current"></i>
+                                <i data-feather="star" class="fill-current"></i>
+                                <i data-feather="star" class="fill-current"></i>
+                                <i data-feather="star" class="fill-current"></i>
+                                <i data-feather="star" class="fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"The Cosmic Fitness Band tracks my workouts with astronomical precision. Love it!"</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+
+    <script>
+        feather.replace();
+    </script>
+    <script src="index.js"></script>
+</body>
+</html>
